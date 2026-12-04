@@ -1,3 +1,5 @@
+![Nakamasa Ichika (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Nakamasa Ichika (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
